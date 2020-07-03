@@ -43,7 +43,7 @@ We recommend you do not change the 'Project directory name'. If this is differen
 
 ### Load the rrtools package and confirm that you have Git installed
 
-If you do not see a message like this '✔ Git is installed on this computer, your username is Ben Marwick', you need to download and install Git, and configure it with your name and email address before proceeding. The free online book [Happy Git With R](http://happygitwithr.com/) has details on how to do this.
+If you do not see a message like this '✔ Git is installed on this computer, your username is Ben Marwick', you need to stop here and download and install Git, and configure it with your name and email address before proceeding. The free online book [Happy Git With R](http://happygitwithr.com/) has details on how to do this.
 
 ![image](https://user-images.githubusercontent.com/1262179/86443815-a705ab80-bcc4-11ea-9ca6-2a4ecc06da61.png)
 
