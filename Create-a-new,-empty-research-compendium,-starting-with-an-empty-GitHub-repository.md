@@ -33,9 +33,17 @@ We will download, or clone, our empty GitHub repository into this new project. C
 
 ## Paste in the URL to your new, empty GitHub repository
 
-We recommend you do not change the 'Project directory name'. If this is different from your GitHub repository name it can cause confusion. You can change the subdirectory location to somewhere suitable on your computer (in this example it is ~/Desktop). Click the Browse button to select a different subdirectory. 
+We recommend you do not change the 'Project directory name'. If this is different from your GitHub repository name it can cause confusion. You can change the subdirectory location to somewhere suitable on your computer (in this example it is ~/Desktop). Click the Browse button to select a different subdirectory. When you are finished, click the 'Create project' button.
 
 ![image](https://user-images.githubusercontent.com/1262179/86441453-15486f00-bcc1-11ea-9bec-975c51bc60f6.png)
+
+## Now we are ready to use rrtools functions to add files and folders to our compendium
+
+![image](https://user-images.githubusercontent.com/1262179/86441982-e4b50500-bcc1-11ea-8a86-b977b1f1ca37.png)
+
+
+
+
 
 
 
