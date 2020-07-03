@@ -41,6 +41,20 @@ We recommend you do not change the 'Project directory name'. If this is differen
 
 ![image](https://user-images.githubusercontent.com/1262179/86441982-e4b50500-bcc1-11ea-8a86-b977b1f1ca37.png)
 
+### Load the rrtools package and confirm that you have Git installed
+
+If you do not see a message like this '✔ Git is installed on this computer, your username is Ben Marwick', you need to download and install Git, and configure it with your name and email address before proceeding. The free online book [Happy Git With R](http://happygitwithr.com/) has details on how to do this.
+
+![image](https://user-images.githubusercontent.com/1262179/86443815-a705ab80-bcc4-11ea-9ca6-2a4ecc06da61.png)
+
+### Run `use_compendium()` in your project directory
+
+This will create some files and folders, and print some messages in the console. You may get a question in the console if it is to overwrite your RProj file, you can answer yes. 
+
+![image](https://user-images.githubusercontent.com/1262179/86444143-2c895b80-bcc5-11ea-9723-629db26fcf9f.png)
+
+
+
 
 
 
