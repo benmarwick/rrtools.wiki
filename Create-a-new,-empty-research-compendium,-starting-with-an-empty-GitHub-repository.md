@@ -59,6 +59,12 @@ To use a different license, replace this line with `usethis::use_gpl3_license(na
 
 ![image](https://user-images.githubusercontent.com/1262179/86444755-2051ce00-bcc6-11ea-975f-f79823df45a5.png)
 
+### Run `rrtools::use_readme_rmd()` to add a readme to give citation information to users
+
+This also adds two other markdown files: a code of conduct for users CONDUCT.md, and basic instructions for people who want to contribute to your project CONTRIBUTING.md, including for first-timers to git and GitHub.
+
+![image](https://user-images.githubusercontent.com/1262179/86445111-acfc8c00-bcc6-11ea-8eab-1d917f5c5bf0.png)
+
 
 
 
