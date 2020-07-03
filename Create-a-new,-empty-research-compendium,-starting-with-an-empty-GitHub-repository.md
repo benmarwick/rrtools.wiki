@@ -65,6 +65,10 @@ This also adds two other markdown files: a code of conduct for users CONDUCT.md,
 
 ![image](https://user-images.githubusercontent.com/1262179/86445111-acfc8c00-bcc6-11ea-8eab-1d917f5c5bf0.png)
 
+### Run `rrtools::use_analysis()`
+
+![image](https://user-images.githubusercontent.com/1262179/86446346-aec74f00-bcc8-11ea-8e64-c02e9afbf676.png)
+
 
 
 
