@@ -37,7 +37,7 @@ We recommend you do not change the 'Project directory name'. If this is differen
 
 ![image](https://user-images.githubusercontent.com/1262179/86441453-15486f00-bcc1-11ea-9bec-975c51bc60f6.png)
 
-## 8. Now we are ready to use rrtools functions to add files and folders to our compendium
+## 8. Now we are ready to use rrtools functions to add files and folders to our compendium. If you don't see the items beginning with a period (.git, etc.), look in the files panel, click 'More' (next to the gear icon), then 'Show Hidden Files', and then you'll see them.  
 
 ![image](https://user-images.githubusercontent.com/1262179/86441982-e4b50500-bcc1-11ea-8a86-b977b1f1ca37.png)
 
