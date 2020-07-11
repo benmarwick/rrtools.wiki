@@ -53,7 +53,7 @@ This will create some files and folders, and print some messages in the console.
 
 ![image](https://user-images.githubusercontent.com/1262179/86444143-2c895b80-bcc5-11ea-9723-629db26fcf9f.png)
 
-### Run `usethis::use_mit_license(name = "My Name)` to add a license for your code
+### Run `usethis::use_mit_license(name = "My Name")` to add a license for your code
 
 To use a different license, replace this line with `usethis::use_gpl3_license(name = "My Name")`, or follow the instructions in the usethis package for other licenses.
 
