@@ -33,7 +33,7 @@ We will download, or clone, our empty GitHub repository into this new project. C
 
 ## 7. Paste in the URL to your new, empty GitHub repository
 
-We recommend you do not change the 'Project directory name'. If this is different from your GitHub repository name it can cause confusion. You can change the subdirectory location to somewhere suitable on your computer (in this example it is ~/Desktop). Click the Browse button to select a different subdirectory. When you are finished, click the 'Create project' button.
+We recommend you do not change the 'Project directory name'. If this is different from your GitHub repository name it can cause confusion. You can change the subdirectory location to somewhere suitable on your computer (in this example it is ~/Desktop). You should choose a directory that does not already have an RStudio project file in it because that could lead to confusion. Click the Browse button to select a different subdirectory. When you are finished, click the 'Create project' button.
 
 ![image](https://user-images.githubusercontent.com/1262179/86441453-15486f00-bcc1-11ea-9bec-975c51bc60f6.png)
 
