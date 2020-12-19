@@ -51,7 +51,7 @@ If you do not see a message like this '✔ Git is installed on this computer, yo
 
 ### 10. Run `use_compendium()` in your project directory
 
-This will create some files and folders, and print some messages in the console. You may get a question in the console if it is to overwrite your RProj file, you can answer yes. 
+This will create some files and folders, and print some messages in the console. You may get a question in the console if it is to overwrite your RProj file, you can answer yes. If you want to edit the DESCRIPTION right away, please take a look at [this chapter](https://r-pkgs.org/description.html#pkg-description) for guidance.
 
 ![image](https://user-images.githubusercontent.com/1262179/86444143-2c895b80-bcc5-11ea-9723-629db26fcf9f.png)
 
