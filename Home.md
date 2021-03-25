@@ -1,1 +1,3 @@
-Here is a guide to archiving your research compendium on OSF to ensure its long-term availability. 
+Here is a guide, illustrated with numerous screenshots, on how to [create a new, empty research compendium, starting with an empty GitHub repository](https://github.com/benmarwick/rrtools/wiki/Create-a-new,-empty-research-compendium,-starting-with-an-empty-GitHub-repository)
+
+Here is a guide to [archiving your research compendium on OSF](https://github.com/benmarwick/rrtools/wiki/Connect-your-research-compendium-on-GitHub-to-a-repository-on-Open-Science-Framework-to-get-a-DOI) to ensure its long-term availability. 
