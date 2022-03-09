@@ -57,7 +57,7 @@ This will create some files and folders, and print some messages in the console.
 
 ### 11. Run `usethis::use_mit_license(copyright_holder = "My Name")` to add a license for your code
 
-To use a different license, replace this line with `usethis::use_gpl3_license(copyright_holder = "My Name")`, or follow the instructions in the usethis package for other licenses.
+To use a different license follow the instructions in the usethis package for other licenses.
 
 ![image](https://user-images.githubusercontent.com/1262179/86444755-2051ce00-bcc6-11ea-975f-f79823df45a5.png)
 
